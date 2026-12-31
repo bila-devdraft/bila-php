@@ -180,4 +180,4 @@ PHP 8.1.0 or higher.
 
 ## Contributing
 
-See [the contributing documentation](https://github.com/bilasdk/php/tree/main/CONTRIBUTING.md).
+See [the contributing documentation](https://github.com/bila-devdraft/bila-php/tree/main/CONTRIBUTING.md).
